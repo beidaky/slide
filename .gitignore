@@ -1,0 +1,10 @@
+# Local helper scripts and private deployment notes
+*.bat
+*.ps1
+CNAME.example
+部署指南_xxuus.com.md
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
